@@ -1,0 +1,14 @@
+[
+  {
+    "id": 1,
+    "title": "Sample Video 1",
+    "url": "https://cdn.jsdelivr.net/gh/izoth-tsukocho/tsukocho-videos@v1.0.0/sample/sample1.mp4",
+    "description": "Video contoh pertama untuk aplikasi Tsukocho"
+  },
+  {
+    "id": 2,
+    "title": "Sample Video 2",
+    "url": "https://cdn.jsdelivr.net/gh/izoth-tsukocho/tsukocho-videos@v1.0.0/sample/sample2.mp4",
+    "description": "Video contoh kedua untuk pengujian player"
+  }
+]
